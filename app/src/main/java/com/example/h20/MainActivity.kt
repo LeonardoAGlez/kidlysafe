@@ -28,6 +28,7 @@ import com.example.h20.Models.PermissionStatus
 import com.example.h20.screens.SettingsScreen
 import com.example.h20.services.ScreenCaptureService
 import androidx.compose.runtime.getValue
+import com.example.h20.navigation.AppNavGraph
 
 object AppDestinations {
     const val HOME_ROUTE = "home" // Asumo que "main" en tu NavHost es tu ruta HOME
