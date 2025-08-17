@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "36913279425",
+    "project_id": "acervo-1e30e",
+    "storage_bucket": "acervo-1e30e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36913279425:android:8a40ebd01ff03cec2ebf40",
+        "android_client_info": {
+          "package_name": "com.example.h20"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmDWKjlii2GVrYzeQu5vpYUCjjcvHQSDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:36913279425:android:74f7565a951d362e2ebf40",
+        "android_client_info": {
+          "package_name": "com.example.parentcontrol"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCmDWKjlii2GVrYzeQu5vpYUCjjcvHQSDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
